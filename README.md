@@ -1,6 +1,3 @@
-# oi-mari.github.io
-Pagina de vendas
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
